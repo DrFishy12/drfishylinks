@@ -30,7 +30,7 @@
       cursor: url('icons8-cursor-100.png') 4 4, auto;
     }
 
-    a, button, .link-card, .stream-title-box, input, .nav-tab {
+    a, button, input, .nav-tab {
       cursor: url('icons8-cursor-100.png') 4 4, pointer;
     }
 
@@ -64,8 +64,6 @@
     }
 
     h1 { font-size: 2rem !important; }
-    .link-title { font-size: 1.05rem !important; }
-    .link-subtitle { font-size: 0.78rem !important; }
     .bio { font-size: 0.84rem !important; }
 
     /* תפריט ניווט עליון בין דפים - בתוך מסגרת זכוכית שקופה */
@@ -1076,10 +1074,6 @@
     h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: 0.04em; margin-bottom: 4px; background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     .official-subtitle { font-size: 0.82rem; color: #ffffff; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; margin-bottom: 12px; }
 
-    .stream-title-box { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 580px; padding: 11px 22px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 16px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: #e2e8f0; text-decoration: none; font-size: 0.96rem; font-weight: 700; letter-spacing: 0.01em; transition: all 0.3s ease; margin-bottom: 10px; }
-    .stream-title-box:hover { background: rgba(255, 255, 255, 0.07); border-color: rgba(255, 255, 255, 0.4); transform: translateY(-1px); }
-    .stream-title-box.is-live { border-color: rgba(83, 252, 24, 0.45); background: rgba(83, 252, 24, 0.05); color: #ffffff; box-shadow: 0 0 20px rgba(83, 252, 24, 0.12); }
-
     /* סטטוס שידור בקיק: ONLINE / OFFLINE (מתעדכן אוטומטית) */
     .live-status {
       direction: ltr;
@@ -1115,48 +1109,6 @@
     @keyframes liveBlink { 50% { opacity: 0.3; } }
 
     .bio { font-size: 0.84rem; color: var(--text-secondary); font-weight: 400; letter-spacing: 0.06em; }
-
-    .links-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: 100%; }
-    .span-full { grid-column: span 2; }
-    .section-divider { grid-column: span 2; height: 1px; background: linear-gradient(90deg, transparent 0%, rgba(83, 252, 24, 0.45) 50%, transparent 100%); box-shadow: 0 0 12px rgba(83, 252, 24, 0.25); margin: 0; }
-
-    .link-card { display: flex; align-items: center; background: var(--card-base); border: 1px solid rgba(255, 255, 255, 0.1); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); padding: 9px 16px; border-radius: 20px; text-decoration: none; color: var(--text-primary); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.65), 0 4px 12px rgba(0, 0, 0, 0.4); transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); position: relative; }
-    .link-card:hover { transform: translateY(-3px); }
-    .card-right-col { flex-direction: row-reverse; }
-    .card-left-col { flex-direction: row; }
-
-    .link-icon { width: 42px; height: 42px; border-radius: 14px; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease; flex-shrink: 0; }
-    .link-icon svg { width: 24px; height: 24px; }
-    .link-card:hover .link-icon { transform: scale(1.06); }
-
-    .link-text-group { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 12px; gap: 3px; }
-    .link-title { font-size: 1.05rem; font-weight: 700; }
-    .link-subtitle { font-size: 0.78rem; color: var(--text-secondary); }
-
-    .card-kick { background: linear-gradient(135deg, rgba(83, 252, 24, 0.09) 0%, var(--card-base) 72%); border-color: rgba(83, 252, 24, 0.28); }
-    .card-kick .link-icon { background: rgba(83, 252, 24, 0.12); border-color: rgba(83, 252, 24, 0.28); color: #53fc18; }
-    .card-kick .link-icon svg { width: 30px; height: auto; }
-    .card-kick:hover { border-color: rgba(83, 252, 24, 0.6); box-shadow: 0 14px 30px -5px rgba(0, 0, 0, 0.75), 0 0 22px rgba(83, 252, 24, 0.22); }
-
-    .card-gold { background: linear-gradient(135deg, rgba(212, 155, 84, 0.1) 0%, var(--card-base) 72%); border-color: rgba(212, 155, 84, 0.28); }
-    .card-gold .link-icon { background: rgba(212, 155, 84, 0.13); border-color: rgba(212, 155, 84, 0.28); color: #d49b54; }
-    .card-gold:hover { border-color: rgba(212, 155, 84, 0.6); box-shadow: 0 14px 30px -5px rgba(0, 0, 0, 0.75), 0 0 22px rgba(212, 155, 84, 0.2); }
-
-    .card-youtube { background: linear-gradient(135deg, rgba(225, 75, 86, 0.09) 0%, var(--card-base) 72%); border-color: rgba(225, 75, 86, 0.24); }
-    .card-youtube .link-icon { background: rgba(225, 75, 86, 0.12); border-color: rgba(225, 75, 86, 0.26); color: #d9535f; }
-    .card-youtube:hover { border-color: rgba(225, 75, 86, 0.55); box-shadow: 0 14px 30px -5px rgba(0, 0, 0, 0.75), 0 0 22px rgba(225, 75, 86, 0.18); }
-
-    .card-tiktok { background: linear-gradient(135deg, rgba(45, 168, 184, 0.1) 0%, var(--card-base) 72%); border-color: rgba(45, 168, 184, 0.25); }
-    .card-tiktok .link-icon { background: rgba(45, 168, 184, 0.13); border-color: rgba(45, 168, 184, 0.28); color: #36b5c5; }
-    .card-tiktok:hover { border-color: rgba(45, 168, 184, 0.45); box-shadow: 0 14px 30px -5px rgba(0, 0, 0, 0.75), 0 0 18px rgba(45, 168, 184, 0.15); }
-
-    .card-instagram { background: linear-gradient(135deg, rgba(196, 108, 155, 0.09) 0%, var(--card-base) 72%); border-color: rgba(196, 108, 155, 0.24); }
-    .card-instagram .link-icon { background: rgba(196, 108, 155, 0.12); border-color: rgba(196, 108, 155, 0.26); color: #c86d9d; }
-    .card-instagram:hover { border-color: rgba(196, 108, 155, 0.55); box-shadow: 0 14px 30px -5px rgba(0, 0, 0, 0.75), 0 0 22px rgba(196, 108, 155, 0.18); }
-
-    .card-discord { background: linear-gradient(135deg, rgba(108, 132, 212, 0.1) 0%, var(--card-base) 72%); border-color: rgba(108, 132, 212, 0.26); }
-    .card-discord .link-icon { background: rgba(108, 132, 212, 0.13); border-color: rgba(108, 132, 212, 0.28); color: #7289da; }
-    .card-discord:hover { border-color: rgba(108, 132, 212, 0.58); box-shadow: 0 14px 30px -5px rgba(0, 0, 0, 0.75), 0 0 22px rgba(108, 132, 212, 0.2); }
 
     /* ===== תשלום ב-Bit (בחלונות החבילות ובכרטיסים בחנות) ===== */
     .bit-logo { display: block; flex-shrink: 0; width: 40px; height: 40px; border-radius: 11px; box-shadow: 0 6px 16px -6px rgba(52, 216, 227, 0.55); }
@@ -1194,91 +1146,244 @@
     }
     @keyframes nameShine { 0%, 100% { background-position: 100% 0; } 50% { background-position: 0% 0; } }
 
-    /* כרטיסי הלינקים: צבע מותג, הטיה תלת-ממדית ופנס שעוקב אחרי העכבר */
-    .card-kick { --brand-rgb: 83, 252, 24; }
-    .card-gold { --brand-rgb: 212, 155, 84; }
-    .card-youtube { --brand-rgb: 225, 75, 86; }
-    .card-tiktok { --brand-rgb: 45, 168, 184; }
-    .card-instagram { --brand-rgb: 196, 108, 155; }
-    .card-discord { --brand-rgb: 108, 132, 212; }
-    .link-card {
-      --rx: 0deg; --ry: 0deg; --mx: 50%; --my: 50%;
+    /* ===== מסך הבית: כרטיס פרופיל + רשת "בנטו" של לינקים ===== */
+    .container:has(#home-view.active-view) { max-width: 1100px; }
+    .hub { width: 100%; display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 16px; align-items: stretch; }
+
+    /* כרטיס הפרופיל */
+    .hero {
+      position: relative;
       isolation: isolate;
       overflow: hidden;
-      transform: perspective(800px) rotateX(var(--rx)) rotateY(var(--ry));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 24px 22px 22px;
+      border-radius: 28px;
+      text-align: center;
+      border: 1px solid transparent;
+      background:
+        linear-gradient(180deg, rgba(16, 20, 31, 0.84) 0%, rgba(9, 12, 19, 0.93) 100%) padding-box,
+        linear-gradient(160deg, rgba(56, 189, 248, 0.55) 0%, rgba(255, 255, 255, 0.06) 35%, rgba(255, 255, 255, 0.04) 65%, rgba(83, 252, 24, 0.45) 100%) border-box;
+      box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.95), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
     }
-    .link-card:hover { transform: perspective(800px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(-3px); }
-    .link-card::before {
+    /* רשת נקודות עדינה בראש הכרטיס */
+    .hero::before {
       content: "";
       position: absolute;
       inset: 0;
       z-index: -1;
-      border-radius: inherit;
-      background: radial-gradient(240px circle at var(--mx) var(--my), rgba(var(--brand-rgb), 0.2), transparent 65%);
-      opacity: 0;
-      transition: opacity 0.35s ease;
       pointer-events: none;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1.4px);
+      background-size: 16px 16px;
+      -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 55%);
+      mask-image: linear-gradient(180deg, #000 0%, transparent 55%);
     }
-    .link-card:hover::before { opacity: 1; }
-    .link-card:hover .link-icon { transform: scale(1.1) rotate(-6deg); box-shadow: 0 0 20px rgba(var(--brand-rgb), 0.45); }
-    /* חץ קטן שמופיע במעבר עכבר (רק בכרטיסים שהם לינק) */
-    a.link-card::after {
+    /* כתמי צבע רכים שזזים לאט בתוך הכרטיס */
+    .hero-glow { position: absolute; inset: 0; z-index: -2; overflow: hidden; border-radius: inherit; pointer-events: none; }
+    .hero-glow::before, .hero-glow::after { content: ""; position: absolute; width: 75%; aspect-ratio: 1; border-radius: 50%; filter: blur(34px); }
+    .hero-glow::before { top: -22%; right: -18%; background: radial-gradient(circle, rgba(56, 189, 248, 0.42), transparent 66%); animation: heroBlobA 14s ease-in-out infinite alternate; }
+    .hero-glow::after { bottom: -24%; left: -20%; background: radial-gradient(circle, rgba(83, 252, 24, 0.3), transparent 66%); animation: heroBlobB 17s ease-in-out infinite alternate; }
+    @keyframes heroBlobA { to { transform: translate(-28%, 30%) scale(1.15); } }
+    @keyframes heroBlobB { to { transform: translate(30%, -24%) scale(1.2); } }
+
+    .hero-kicker { direction: ltr; display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px; font-size: 0.64rem; font-weight: 800; letter-spacing: 0.26em; color: #dff7ff; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); }
+    .hero-kicker i { width: 6px; height: 6px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 8px #38bdf8; animation: liveBlink 2.4s ease-in-out infinite; }
+
+    .hero-avatar { position: relative; margin: 2px 0 12px; }
+    .hero .avatar-wrapper { width: 124px; height: 124px; padding: 4px; margin: 0; }
+    /* הילה כתומה מאחורי הלוגו, בצבע האש */
+    .hero-avatar::before { content: ""; position: absolute; inset: -20px; z-index: -1; border-radius: 50%; background: radial-gradient(circle, rgba(255, 122, 26, 0.32) 0%, rgba(56, 189, 248, 0.1) 45%, transparent 68%); animation: haloPulse 3.4s ease-in-out infinite; }
+    @keyframes haloPulse { 50% { transform: scale(1.1); opacity: 0.6; } }
+    /* ONLINE / OFFLINE על הקצה התחתון של התמונה */
+    .hero .live-status { position: absolute; left: 0; right: 0; bottom: -12px; width: max-content; min-width: 0; margin: 0 auto; padding: 4px 12px; gap: 6px; font-size: 0.62rem; letter-spacing: 0.16em; background: rgba(10, 13, 21, 0.94); border-color: rgba(255, 255, 255, 0.16); box-shadow: 0 8px 18px -8px rgba(0, 0, 0, 0.9); }
+    .hero .live-status.is-online { background: rgba(8, 26, 10, 0.95); }
+    .hero .live-dot { width: 7px; height: 7px; }
+
+    .hero-id { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    #home-view .hero h1 { margin: 0; font-size: 2.35rem !important; line-height: 1.05; letter-spacing: 0.02em; }
+    .hero-roles { direction: ltr; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+    .hero-roles span { direction: ltr; padding: 4px 11px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; color: #cbd5e1; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); }
+    .hero-roles span:nth-child(1) { color: #a5e9ff; border-color: rgba(56, 189, 248, 0.32); }
+    .hero-roles span:nth-child(2) { color: #bfff9f; border-color: rgba(83, 252, 24, 0.32); }
+    .hero-roles span:nth-child(3) { color: #d9ccff; border-color: rgba(167, 139, 250, 0.36); }
+
+    /* השידור האחרון / עכשיו בשידור (מתעדכן מקיק) */
+    .hero-stream { position: relative; width: 100%; display: flex; flex-direction: column; gap: 6px; margin-top: 4px; padding: 12px 14px; border-radius: 18px; text-align: right; text-decoration: none; color: #e2e8f0; background: rgba(255, 255, 255, 0.035); border: 1px solid rgba(255, 255, 255, 0.1); transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease; }
+    .hero-stream:hover { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.22); transform: translateY(-2px); }
+    .hero-stream.is-live { border-color: rgba(83, 252, 24, 0.45); background: rgba(83, 252, 24, 0.06); box-shadow: 0 0 26px -8px rgba(83, 252, 24, 0.5); }
+    .hs-label { display: flex; align-items: center; gap: 8px; font-size: 0.68rem; font-weight: 700; color: #8b97aa; }
+    .hs-k { direction: ltr; padding: 2px 7px; border-radius: 6px; font-size: 0.6rem; font-weight: 900; letter-spacing: 0.14em; color: #04130a; background: #53fc18; }
+    .hs-when .on { display: none; color: #b6ff9a; }
+    .hero-stream.is-live .hs-when .on { display: inline; }
+    .hero-stream.is-live .hs-when .off { display: none; }
+    .hero-stream:not(.has-title) .hs-when { display: none; }
+    .hs-title { font-size: 0.92rem; font-weight: 700; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .hs-go { position: absolute; top: 12px; left: 12px; width: 15px; height: 15px; color: #64748b; transition: transform 0.3s ease, color 0.3s ease; }
+    .hero-stream:hover .hs-go { color: #ffffff; transform: translate(-2px, -2px); }
+
+    /* רשת הלינקים */
+    .bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(124px, auto); gap: 12px; }
+    .tile {
+      --b: #94a3b8;
+      --b-rgb: 148, 163, 184;
+      --rx: 0deg; --ry: 0deg; --mx: 50%; --my: 50%;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      min-width: 0;
+      padding: 16px 16px 15px;
+      border-radius: 22px;
+      text-align: right;
+      text-decoration: none;
+      color: var(--text-primary);
+      border: 1px solid transparent;
+      background:
+        radial-gradient(120% 90% at 100% 0%, rgba(var(--b-rgb), 0.16), transparent 60%) padding-box,
+        linear-gradient(180deg, rgba(17, 21, 32, 0.86), rgba(10, 13, 21, 0.93)) padding-box,
+        linear-gradient(150deg, rgba(var(--b-rgb), 0.5) 0%, rgba(255, 255, 255, 0.06) 45%, rgba(var(--b-rgb), 0.2) 100%) border-box;
+      box-shadow: 0 18px 40px -22px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      transform: perspective(800px) rotateX(var(--rx)) rotateY(var(--ry));
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+    }
+    .tile:hover { transform: perspective(800px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(-4px); box-shadow: 0 26px 50px -22px rgba(0, 0, 0, 0.95), 0 0 36px -10px rgba(var(--b-rgb), 0.6); }
+    .tile:focus-visible { outline: 2px solid var(--b); outline-offset: 3px; }
+    /* פנס שעוקב אחרי העכבר */
+    .tile::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: radial-gradient(260px circle at var(--mx) var(--my), rgba(var(--b-rgb), 0.22), transparent 65%); opacity: 0; transition: opacity 0.35s ease; pointer-events: none; }
+    .tile:hover::before { opacity: 1; }
+    /* סמל ענק ושקוף בפינה של כל כרטיס */
+    .tile-mark { position: absolute; left: -16px; bottom: -20px; z-index: -1; width: 100px; height: 100px; color: rgb(var(--b-rgb)); opacity: 0.08; transform: rotate(-14deg); transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease; pointer-events: none; }
+    .tile-mark svg { display: block; width: 100%; height: 100%; }
+    .tile:hover .tile-mark { opacity: 0.15; transform: rotate(-4deg) scale(1.1); }
+
+    .tile-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .tile-icon { flex-shrink: 0; width: 46px; height: 46px; border-radius: 15px; display: grid; place-items: center; color: var(--b); background: linear-gradient(145deg, rgba(var(--b-rgb), 0.26), rgba(var(--b-rgb), 0.06)); border: 1px solid rgba(var(--b-rgb), 0.4); box-shadow: 0 10px 22px -10px rgba(var(--b-rgb), 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.12); transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .tile-icon svg { width: 24px; height: 24px; }
+    .tile:hover .tile-icon { transform: scale(1.1) rotate(-7deg); }
+    .tile-go { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; color: #94a3b8; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); transition: color 0.3s ease, background 0.3s ease, border-color 0.3s ease; }
+    .tile-go svg { width: 14px; height: 14px; transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .tile:hover .tile-go { color: #0b0f17; background: var(--b); border-color: var(--b); }
+    .tile:hover .tile-go svg { transform: translate(-2px, -2px); }
+    .tile-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .tile-title { font-size: 1.05rem; font-weight: 800; line-height: 1.2; }
+    .tile-sub { font-size: 0.78rem; line-height: 1.4; color: #94a3b8; }
+    .tile-wide { grid-column: span 2; }
+    .tile.is-soon { cursor: default; }
+    .soon-badge { flex-shrink: 0; padding: 4px 10px; border-radius: 999px; font-size: 0.64rem; font-weight: 800; color: var(--b); background: rgba(var(--b-rgb), 0.1); border: 1px dashed rgba(var(--b-rgb), 0.5); }
+
+    /* צבע מותג לכל כרטיס */
+    .t-discord { --b: #8c9bff; --b-rgb: 140, 155, 255; }
+    .t-youtube { --b: #ff5a66; --b-rgb: 255, 90, 102; }
+    .t-instagram { --b: #f472b6; --b-rgb: 244, 114, 182; }
+    .t-tiktok { --b: #36d6e7; --b-rgb: 54, 214, 231; }
+    .t-g2e { --b: #f5c542; --b-rgb: 245, 197, 66; }
+    .t-tip { --b: #fb7185; --b-rgb: 251, 113, 133; }
+
+    /* כרטיס הקיק: מסגרת אור שמסתובבת, פסים זזים ברקע ותג LIVE בזמן שידור */
+    @property --kick-angle { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+    .t-kick {
+      --b: #53fc18;
+      --b-rgb: 83, 252, 24;
+      grid-column: span 2;
+      gap: 14px;
+      padding: 20px 22px 18px;
+      background:
+        radial-gradient(90% 120% at 100% 0%, rgba(83, 252, 24, 0.2), transparent 60%) padding-box,
+        linear-gradient(180deg, rgb(14, 20, 22), rgb(9, 13, 17)) padding-box,
+        conic-gradient(from var(--kick-angle), rgba(83, 252, 24, 0.15) 0deg, rgba(83, 252, 24, 0.95) 40deg, rgba(83, 252, 24, 0.15) 90deg, rgba(83, 252, 24, 0.15) 180deg, rgba(56, 189, 248, 0.75) 220deg, rgba(83, 252, 24, 0.15) 270deg) border-box;
+      animation: kickBorderSpin 5s linear infinite;
+    }
+    .t-kick::after {
       content: "";
       position: absolute;
-      top: 50%;
-      width: 14px;
-      height: 14px;
-      margin-top: -7px;
-      background: rgb(var(--brand-rgb));
-      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17 17 7 7M7 17V7h10'/%3E%3C/svg%3E") center / contain no-repeat;
-      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17 17 7 7M7 17V7h10'/%3E%3C/svg%3E") center / contain no-repeat;
-      opacity: 0;
-      transition: opacity 0.3s ease, translate 0.3s ease;
+      inset: 0;
+      z-index: -1;
       pointer-events: none;
+      background: repeating-linear-gradient(115deg, rgba(83, 252, 24, 0.07) 0 2px, transparent 2px 16px);
+      background-size: 200% 100%;
+      -webkit-mask-image: linear-gradient(270deg, #000 0%, transparent 75%);
+      mask-image: linear-gradient(270deg, #000 0%, transparent 75%);
+      animation: kickStripes 14s linear infinite;
     }
-    a.link-card.card-left-col::after { left: 16px; translate: 6px 6px; }
-    a.link-card.card-right-col::after { right: 16px; translate: -6px 6px; }
-    a.link-card:hover::after { opacity: 0.9; translate: 0 0; }
-
-    /* כרטיס הקיק: מסגרת אור שמסתובבת סביבו + תג LIVE בזמן שידור */
-    @property --kick-angle { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
-    .card-kick.span-full, .card-kick.span-full:hover {
-      border-color: transparent;
-      background:
-        linear-gradient(135deg, rgba(83, 252, 24, 0.12) 0%, rgba(15, 19, 29, 0) 70%) padding-box,
-        linear-gradient(rgb(15, 19, 29), rgb(15, 19, 29)) padding-box,
-        conic-gradient(from var(--kick-angle), rgba(83, 252, 24, 0.14) 0deg, rgba(83, 252, 24, 0.95) 40deg, rgba(83, 252, 24, 0.14) 90deg, rgba(83, 252, 24, 0.14) 180deg, rgba(56, 189, 248, 0.75) 220deg, rgba(83, 252, 24, 0.14) 270deg) border-box;
-    }
-    .card-kick.span-full { animation: kickBorderSpin 5s linear infinite; }
-    .card-kick.span-full.is-live { animation-duration: 2s; box-shadow: 0 0 0 1px rgba(83, 252, 24, 0.25), 0 0 34px rgba(83, 252, 24, 0.35); }
-    .card-kick.is-live::after { display: none; }
+    @keyframes kickStripes { to { background-position: -200% 0; } }
     @keyframes kickBorderSpin { to { --kick-angle: 360deg; } }
-    .kick-live-badge {
-      position: absolute;
-      top: 8px;
-      left: 12px;
-      display: none;
-      align-items: center;
-      gap: 5px;
-      direction: ltr;
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-size: 0.62rem;
-      font-weight: 800;
-      letter-spacing: 0.12em;
-      color: #04130a;
-      background: #53fc18;
-      box-shadow: 0 0 12px rgba(83, 252, 24, 0.7);
-    }
+    .t-kick.is-live { animation-duration: 2s; box-shadow: 0 0 0 1px rgba(83, 252, 24, 0.25), 0 0 46px -6px rgba(83, 252, 24, 0.55); }
+    .kick-brand { display: inline-flex; align-items: center; gap: 10px; }
+    .kick-word { display: block; width: 100px; height: 32px; color: #53fc18; filter: drop-shadow(0 0 14px rgba(83, 252, 24, 0.45)); }
+    .kick-live-badge { display: none; align-items: center; gap: 5px; direction: ltr; padding: 3px 9px; border-radius: 999px; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.12em; color: #04130a; background: #53fc18; box-shadow: 0 0 12px rgba(83, 252, 24, 0.7); }
     .kick-live-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #04130a; animation: liveBlink 1s ease-in-out infinite; }
-    .card-kick.is-live .kick-live-badge { display: inline-flex; }
+    .t-kick.is-live .kick-live-badge { display: inline-flex; }
+    .kick-cta { display: inline-flex; align-items: center; gap: 7px; padding: 9px 15px; border-radius: 12px; white-space: nowrap; font-size: 0.82rem; font-weight: 800; color: #04130a; background: linear-gradient(135deg, #6dff3a, #1fb84a); box-shadow: 0 12px 26px -12px rgba(83, 252, 24, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.4); }
+    .kick-cta svg { width: 15px; height: 15px; transition: transform 0.3s ease; }
+    .t-kick:hover .kick-cta svg { transform: translateX(-4px); }
+    .kick-cta .on { display: none; }
+    .t-kick.is-live .kick-cta .on { display: inline; }
+    .t-kick.is-live .kick-cta .off { display: none; }
+    .t-kick .tile-title { font-size: 1.4rem; }
+    .t-kick .tile-sub { font-size: 0.84rem; color: #a3bf9b; }
+    .t-kick.is-live .tile-sub { color: #b6ff9a; font-weight: 700; }
+    .view-section.is-entering .t-kick[data-enter] { animation: enterRise 0.75s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--d, 0) * 65ms + 40ms) backwards, kickBorderSpin 5s linear infinite; }
+
+    /* טאבלט: כרטיס הפרופיל לרוחב מעל הלינקים */
+    @media (max-width: 960px) {
+      .hub { grid-template-columns: 1fr; }
+      .hero { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "avatar kicker" "avatar id" "stream stream"; align-items: center; justify-items: start; column-gap: 22px; row-gap: 10px; padding: 20px 22px; text-align: right; }
+      .hero-kicker { grid-area: kicker; align-self: end; }
+      .hero-avatar { grid-area: avatar; margin: 0 0 12px; }
+      .hero-id { grid-area: id; align-self: start; align-items: flex-start; }
+      .hero-roles { justify-content: flex-start; }
+      .hero-stream { grid-area: stream; margin-top: 2px; }
+    }
+    /* טלפון: הכל קומפקטי כדי שמסך הבית ייכנס בלי גלילה */
+    @media (max-width: 640px) {
+      .hub { gap: 10px; }
+      .hero { column-gap: 14px; row-gap: 7px; padding: 14px 14px 13px; border-radius: 22px; }
+      .hero .avatar-wrapper { width: 80px; height: 80px; padding: 3px; }
+      .hero-avatar { margin-bottom: 10px; }
+      .hero-avatar::before { inset: -12px; }
+      .hero .live-status { bottom: -10px; padding: 3px 9px; gap: 5px; font-size: 0.56rem; }
+      .hero .live-dot { width: 6px; height: 6px; }
+      .hero-kicker { padding: 4px 9px; font-size: 0.54rem; letter-spacing: 0.2em; }
+      .hero-id { gap: 7px; }
+      #home-view .hero h1 { font-size: 1.7rem !important; }
+      .hero-roles { gap: 4px; }
+      .hero-roles span { padding: 3px 8px; font-size: 0.6rem; }
+      .hero-stream { padding: 9px 12px; gap: 4px; border-radius: 14px; }
+      .hs-title { font-size: 0.82rem; }
+      .hs-go { top: 10px; left: 10px; }
+      .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; gap: 8px; }
+      .tile { flex-direction: row; align-items: center; justify-content: flex-start; gap: 10px; padding: 10px; border-radius: 16px; }
+      .tile-top { display: contents; }
+      .tile-go { display: none; }
+      .tile-icon { width: 38px; height: 38px; border-radius: 12px; }
+      .tile-icon svg { width: 20px; height: 20px; }
+      .tile-title { font-size: 0.9rem; }
+      .tile-sub { font-size: 0.68rem; line-height: 1.35; }
+      .tile-mark { left: -10px; bottom: -14px; width: 64px; height: 64px; }
+      .tile-wide { grid-column: auto; }
+      .soon-badge { position: absolute; top: 6px; left: 6px; padding: 2px 7px; font-size: 0.55rem; }
+      .t-kick { grid-column: 1 / -1; flex-direction: column; align-items: stretch; gap: 8px; padding: 12px 14px; }
+      .t-kick .tile-top { display: flex; align-items: center; }
+      .kick-word { width: 80px; height: 26px; }
+      .kick-cta { padding: 7px 12px; font-size: 0.75rem; }
+      .t-kick .tile-title { font-size: 1.1rem; }
+      .t-kick .tile-sub { font-size: 0.74rem; }
+    }
 
     /* כניסה מדורגת של התוכן: בטעינה, אחרי האינטרו ובכל מעבר בין עמודים */
     .view-section.is-entering [data-enter] { animation: enterRise 0.75s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--d, 0) * 65ms + 40ms) backwards; }
     .view-section.is-entering h1[data-enter] { animation: enterTitle 0.9s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--d, 0) * 65ms + 40ms) backwards, nameShine 7s ease-in-out infinite; }
     .view-section.is-entering .avatar-wrapper[data-enter] { animation: enterPop 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) 40ms backwards, ringSpin 6s linear infinite; }
-    .view-section.is-entering .section-divider[data-enter] { animation-name: enterLine; }
-    .view-section.is-entering .card-kick.span-full[data-enter] { animation: enterRise 0.75s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--d, 0) * 65ms + 40ms) backwards, kickBorderSpin 5s linear infinite; }
     @keyframes enterRise { from { opacity: 0; translate: 0 16px; scale: 0.97; filter: blur(6px); } }
     @keyframes enterTitle { from { opacity: 0; letter-spacing: 0.35em; filter: blur(8px); } }
     @keyframes enterPop { from { opacity: 0; scale: 0.5; filter: blur(8px); } }
@@ -1901,16 +2006,6 @@
       .avatar-wrapper { width: 76px; height: 76px; margin-bottom: 8px; }
       h1 { font-size:  !important; }
       .official-subtitle { margin-bottom: 8px; }
-      .stream-title-box { padding: 9px 14px; font-size: 0.84rem; margin-bottom: 8px; }
-      .live-status { margin-top: 8px; padding: 6px 18px; }
-      .links-grid { gap: 8px; }
-      .link-card { padding: 9px 10px; border-radius: 16px; }
-      .link-icon { width: 34px; height: 34px; border-radius: 11px; }
-      .link-icon svg { width: 18px; height: 18px; }
-      .card-kick .link-icon svg { width: 24px; }
-      .link-text-group { padding: 0 6px; gap: 2px; }
-      .link-title { font-size:  !important; }
-      .link-subtitle { font-size:  !important; line-height: 1.35; }
       .shop-grid, .shop-steps { grid-template-columns: 1fr; }
       .footer { margin-top: 14px !important; }
     }
@@ -2134,6 +2229,12 @@
       <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
       <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
       <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="i-kick-word" viewBox="0 0 933 300"><g fill="currentColor" stroke="none"><path d="M0 0h100v100h50V50h50V0h100v100h-50v50h-50v50h50v50h50v100H200v-50h-50v-50h-50v100H0V0zm350 0h100v300H350V0zm150 0h250v100H600v100h150v100H500V0zm300 0h100v100h50V50h50V0h100v100h-50v50h-50v50h50v50h50v100H950v-50h-50v-50h-50v100H800V0z" transform="scale(0.848, 1)"/></g></symbol>
+      <symbol id="i-g2e" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"></line><path d="M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></g></symbol>
+      <symbol id="i-youtube" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></g></symbol>
+      <symbol id="i-tiktok" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></g></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></g></symbol>
+      <symbol id="i-tip" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></g></symbol>
       <symbol id="i-access" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="6.8" r="1.4" fill="currentColor" stroke="none"/><path d="M6.8 9.6 12 10.6l5.2-1M12 10.6v3.6l-2.6 4.4M12 14.2l2.6 4.4"/></symbol>
       <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></symbol>
       <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></symbol>
@@ -2303,114 +2404,120 @@
 
     <!-- ================= עמוד הבית (HOME) ================= -->
     <div id="home-view" class="view-section active-view">
-      <header class="profile">
-        <div class="avatar-wrapper" id="avatarWrapper" data-enter style="--d: 0">
-          <div class="avatar fire-logo" data-fire-logo><img src="logo.png" alt="DrFishyQw"></div>
-        </div>
-        <h1 data-enter style="--d: 1">DrFishyQw</h1>
-        <p class="official-subtitle" data-enter style="--d: 2">OFFICIAL LINKS</p>
+      <div class="hub">
+        <!-- כרטיס הפרופיל -->
+        <header class="hero" data-enter style="--d: 0">
+          <span class="hero-glow" aria-hidden="true"></span>
+          <span class="hero-kicker" data-enter style="--d: 1"><i aria-hidden="true"></i>OFFICIAL LINKS</span>
+          <div class="hero-avatar">
+            <div class="avatar-wrapper" id="avatarWrapper" data-enter style="--d: 1">
+              <div class="avatar fire-logo" data-fire-logo><img src="logo.png" alt="DrFishyQw"></div>
+            </div>
+            <a href="https://kick.com/drfishyqw" target="_blank" class="live-status is-checking" id="liveStatus" aria-live="polite">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span id="liveStatusText">CHECKING</span>
+            </a>
+          </div>
+          <div class="hero-id">
+            <h1 data-enter style="--d: 2">DrFishyQw</h1>
+            <p class="hero-roles" data-enter style="--d: 3"><span>Creator</span><span>Streamer</span><span>Community</span></p>
+          </div>
+          <a href="https://kick.com/drfishyqw" target="_blank" class="hero-stream" id="streamTitleBox" data-enter style="--d: 4">
+            <span class="hs-label"><b class="hs-k">KICK</b><span class="hs-when"><span class="off">השידור האחרון</span><span class="on">עכשיו בשידור חי</span></span></span>
+            <span class="hs-title" id="streamTitleText">טוען סטטוס שידור...</span>
+            <svg class="hs-go ico" aria-hidden="true"><use href="#i-arrow-ul"/></svg>
+          </a>
+        </header>
 
-        <a href="https://kick.com/drfishyqw" target="_blank" class="stream-title-box" id="streamTitleBox" data-enter style="--d: 3">
-          <span id="streamTitleText">טוען סטטוס שידור...</span>
-        </a>
+        <!-- הלינקים -->
+        <main class="bento">
+          <a href="https://kick.com/drfishyqw" target="_blank" class="tile t-kick" id="kickCard" data-enter style="--d: 3">
+            <div class="tile-top">
+              <span class="kick-brand">
+                <svg class="kick-word" aria-label="Kick" role="img"><use href="#i-kick-word"/></svg>
+                <span class="kick-live-badge" aria-hidden="true">LIVE</span>
+              </span>
+              <span class="kick-cta" aria-hidden="true"><span class="off">לערוץ</span><span class="on">צפו עכשיו</span><svg class="ico"><use href="#i-arrow"/></svg></span>
+            </div>
+            <div class="tile-text">
+              <span class="tile-title">הלייבים של פישי</span>
+              <span class="tile-sub" id="kickSubtitle">ערוץ הקיק של פישי</span>
+            </div>
+          </a>
 
-        <p class="bio" data-enter style="--d: 4">Creator • Streamer • Community</p>
+          <a href="https://discord.gg/9EQw68G7tW" target="_blank" class="tile t-discord" data-enter style="--d: 4">
+            <span class="tile-mark" aria-hidden="true"><svg class="ico-fill"><use href="#i-discord"/></svg></span>
+            <div class="tile-top">
+              <span class="tile-icon"><svg class="ico-fill" aria-hidden="true"><use href="#i-discord"/></svg></span>
+              <span class="tile-go" aria-hidden="true"><svg class="ico"><use href="#i-arrow-ul"/></svg></span>
+            </div>
+            <div class="tile-text">
+              <span class="tile-title">Discord</span>
+              <span class="tile-sub">שרת הדיסקורד של פישי</span>
+            </div>
+          </a>
 
-        <a href="https://kick.com/drfishyqw" target="_blank" class="live-status is-checking" id="liveStatus" aria-live="polite" data-enter style="--d: 5">
-          <span class="live-dot" aria-hidden="true"></span>
-          <span id="liveStatusText">CHECKING</span>
-        </a>
-      </header>
+          <a href="https://www.youtube.com/@drfishyqw" target="_blank" class="tile t-youtube" data-enter style="--d: 5">
+            <span class="tile-mark" aria-hidden="true"><svg><use href="#i-youtube"/></svg></span>
+            <div class="tile-top">
+              <span class="tile-icon"><svg aria-hidden="true"><use href="#i-youtube"/></svg></span>
+              <span class="tile-go" aria-hidden="true"><svg class="ico"><use href="#i-arrow-ul"/></svg></span>
+            </div>
+            <div class="tile-text">
+              <span class="tile-title">YouTube Clips</span>
+              <span class="tile-sub">קטעים נבחרים מהלייבים</span>
+            </div>
+          </a>
 
-      <main class="links-grid">
-        <a href="https://kick.com/drfishyqw" target="_blank" class="link-card card-kick card-left-col span-full" id="kickCard" data-enter style="--d: 6">
-          <span class="kick-live-badge" aria-hidden="true">LIVE</span>
-          <div class="link-icon">
-            <svg viewBox="0 0 933 300" fill="currentColor" aria-hidden="true">
-              <path d="M0 0h100v100h50V50h50V0h100v100h-50v50h-50v50h50v50h50v100H200v-50h-50v-50h-50v100H0V0zm350 0h100v300H350V0zm150 0h250v100H600v100h150v100H500V0zm300 0h100v100h50V50h50V0h100v100h-50v50h-50v50h50v50h50v100H950v-50h-50v-50h-50v100H800V0z" transform="scale(0.848, 1)"/>
-            </svg>
-          </div>
-          <div class="link-text-group">
-            <span class="link-title">Kick</span>
-            <span class="link-subtitle" id="kickSubtitle">ערוץ הקיק של פישי</span>
-          </div>
-        </a>
+          <a href="https://www.instagram.com/_shahar_shimon/" target="_blank" class="tile t-instagram" data-enter style="--d: 6">
+            <span class="tile-mark" aria-hidden="true"><svg><use href="#i-instagram"/></svg></span>
+            <div class="tile-top">
+              <span class="tile-icon"><svg aria-hidden="true"><use href="#i-instagram"/></svg></span>
+              <span class="tile-go" aria-hidden="true"><svg class="ico"><use href="#i-arrow-ul"/></svg></span>
+            </div>
+            <div class="tile-text">
+              <span class="tile-title">Instagram</span>
+              <span class="tile-sub">עקבו אחרי פישי באינסטגרם</span>
+            </div>
+          </a>
 
-        <div class="section-divider" data-enter style="--d: 7"></div>
+          <div class="tile t-tiktok is-soon" data-enter style="--d: 7">
+            <span class="tile-mark" aria-hidden="true"><svg><use href="#i-tiktok"/></svg></span>
+            <div class="tile-top">
+              <span class="tile-icon"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></span>
+              <span class="soon-badge">בקרוב</span>
+            </div>
+            <div class="tile-text">
+              <span class="tile-title">TikTok</span>
+              <span class="tile-sub">העמוד נפתח בקרוב!</span>
+            </div>
+          </div>
 
-        <a href="https://discord.gg/QYRdGG52Td" target="_blank" class="link-card card-gold card-right-col" data-enter style="--d: 8">
-          <div class="link-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="12" y1="2" x2="12" y2="22"></line>
-              <path d="M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
-            </svg>
-          </div>
-          <div class="link-text-group">
-            <span class="link-title">Game2Earn Community</span>
-            <span class="link-subtitle">היכנסו כדי להרוויח כסף</span>
-          </div>
-        </a>
+          <a href="https://discord.gg/QYRdGG52Td" target="_blank" class="tile t-g2e tile-wide" data-enter style="--d: 8">
+            <span class="tile-mark" aria-hidden="true"><svg><use href="#i-g2e"/></svg></span>
+            <div class="tile-top">
+              <span class="tile-icon"><svg aria-hidden="true"><use href="#i-g2e"/></svg></span>
+              <span class="tile-go" aria-hidden="true"><svg class="ico"><use href="#i-arrow-ul"/></svg></span>
+            </div>
+            <div class="tile-text">
+              <span class="tile-title">Game2Earn Community</span>
+              <span class="tile-sub">היכנסו כדי להרוויח כסף</span>
+            </div>
+          </a>
 
-        <a href="https://www.youtube.com/@drfishyqw" target="_blank" class="link-card card-youtube card-left-col" data-enter style="--d: 9">
-          <div class="link-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-            </svg>
-          </div>
-          <div class="link-text-group">
-            <span class="link-title">YouTube Clips</span>
-            <span class="link-subtitle">קטעים נבחרים מהלייבים</span>
-          </div>
-        </a>
-
-        <div class="link-card card-tiktok card-right-col" data-enter style="--d: 10">
-          <div class="link-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
-            </svg>
-          </div>
-          <div class="link-text-group">
-            <span class="link-title">TikTok</span>
-            <span class="link-subtitle">העמוד נפתח בקרוב!</span>
-          </div>
-        </div>
-
-        <a href="https://www.instagram.com/_shahar_shimon/" target="_blank" class="link-card card-instagram card-left-col" data-enter style="--d: 11">
-          <div class="link-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-            </svg>
-          </div>
-          <div class="link-text-group">
-            <span class="link-title">Instagram</span>
-            <span class="link-subtitle">עקבו אחרי פישי באינסטגרם</span>
-          </div>
-        </a>
-
-        <a href="https://streamelements.com/drfishyqw-6cc8f/tip" target="_blank" class="link-card card-gold card-right-col" data-enter style="--d: 12">
-          <div class="link-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
-            </svg>
-          </div>
-          <div class="link-text-group">
-            <span class="link-title">תרומות</span>
-            <span class="link-subtitle">מוזמנים לתרום כאן</span>
-          </div>
-        </a>
-
-        <a href="https://discord.gg/9EQw68G7tW" target="_blank" class="link-card card-discord card-left-col" data-enter style="--d: 13">
-          <div class="link-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/>
-            </svg>
-          </div>
-          <div class="link-text-group">
-            <span class="link-title">Discord</span>
-            <span class="link-subtitle">שרת הדיסקורד של פישי</span>
-          </div>
-        </a>
-      </main>
+          <a href="https://streamelements.com/drfishyqw-6cc8f/tip" target="_blank" class="tile t-tip" data-enter style="--d: 9">
+            <span class="tile-mark" aria-hidden="true"><svg><use href="#i-tip"/></svg></span>
+            <div class="tile-top">
+              <span class="tile-icon"><svg aria-hidden="true"><use href="#i-tip"/></svg></span>
+              <span class="tile-go" aria-hidden="true"><svg class="ico"><use href="#i-arrow-ul"/></svg></span>
+            </div>
+            <div class="tile-text">
+              <span class="tile-title">תרומות</span>
+              <span class="tile-sub">מוזמנים לתרום כאן</span>
+            </div>
+          </a>
+        </main>
+      </div>
     </div>
 
     <!-- ================= עמוד החנות (SHOP) ================= -->
@@ -3287,12 +3394,12 @@
 
       if (isLive) {
         titleEl.textContent = data.livestream.session_title || 'בשידור חי עכשיו ב-Kick!';
-        box.classList.add('is-live'); avatarWrapper.classList.add('is-live');
+        box.classList.add('is-live', 'has-title'); avatarWrapper.classList.add('is-live');
         kickSubtitle.textContent = `בשידור חי (${data.livestream.viewer_count} צופים)`;
       } else {
         const lastTitle = data?.previous_livestreams?.[0]?.session_title;
         titleEl.textContent = lastTitle || 'לא בשידור כרגע • לחצו למעבר לערוץ ב-Kick';
-        box.classList.remove('is-live'); avatarWrapper.classList.remove('is-live');
+        box.classList.remove('is-live'); box.classList.toggle('has-title', !!lastTitle); avatarWrapper.classList.remove('is-live');
         kickSubtitle.textContent = 'ערוץ הקיק של פישי';
       }
     }
@@ -3457,7 +3564,7 @@
     });
 
     // ===== הטיה תלת-ממדית ופנס על כרטיסי הלינקים =====
-    document.querySelectorAll('.link-card').forEach(card => {
+    document.querySelectorAll('.tile').forEach(card => {
       card.addEventListener('mousemove', (e) => {
         if (document.body.classList.contains('pause-motion')) return;
         const r = card.getBoundingClientRect();
