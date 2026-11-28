@@ -1779,9 +1779,6 @@
     .info-head { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
     .info-kicker { direction: ltr; display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.24em; color: #c4ecff; background: rgba(var(--tech-rgb), 0.08); border: 1px solid rgba(var(--tech-rgb), 0.28); }
     .info-kicker svg { width: 14px; height: 14px; color: var(--tech); }
-    .info-title { font-size: clamp(1.8rem, 3.4vw, 2.5rem); font-weight: 800; line-height: 1.1; }
-    .info-title span { background: linear-gradient(100deg, var(--tech) 0%, var(--violet) 50%, #53fc18 100%); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: infoGrad 6s ease-in-out infinite; }
-    @keyframes infoGrad { 50% { background-position: 100% 0; } }
     .info-sub { max-width: 520px; font-size: 0.9rem; color: #9aa6b8; }
 
     .info-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 18px; align-items: stretch; }
@@ -1973,7 +1970,6 @@
     }
     @media (max-width: 640px) {
       .info { gap: 14px; }
-      .info-title { font-size: 1.75rem; }
       .info-sub { font-size: 0.82rem; }
       .info-grid { gap: 14px; }
       .info-panel { padding: 16px 13px; border-radius: 20px; gap: 12px; }
@@ -2631,7 +2627,6 @@
       <section class="info">
         <header class="info-head" data-enter style="--d: 0">
           <span class="info-kicker"><svg class="ico"><use href="#i-info"/></svg>FISHY INFO</span>
-          <h2 class="info-title">כל המידע על <span>פישי</span></h2>
           <p class="info-sub">הסטאפ שאיתו אני משדר, והפקודות שכדאי להכיר בצ'אט של הלייב.</p>
         </header>
 
